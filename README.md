@@ -68,7 +68,7 @@ React UI  ──JSON──►  Controller  ──►  Service  ──►  Reposi
 
 ---
 
-## 4. Using the repositories in your service
+## 4. Using the repositories in service
 
 Ask for the repository in your constructor. Spring passes it in automatically:
 
@@ -106,7 +106,7 @@ public class ReservationService {
 }
 ```
 
-### Methods you get
+### Methods 
 
 Every repository also has `save`, `findById`, `findAll`, `count`, `deleteById` built in.
 
@@ -122,7 +122,7 @@ Every repository also has `save`, `findById`, `findAll`, `count`, `deleteById` b
 | | `isTableFree(tableId, start, end, ignoreId)` | **Double-booking check.** Pass the reservation's own id when modifying it, `null` for new ones |
 | `WaitlistRepository` | `findActiveInOrder()` | The current line, first come first served |
 
-### Model methods you'll use
+### Model methods 
 
 - `DiningTable`: `canSeat(size)`, `suits(size, preference)`, `setStatus(...)`
 - `Reservation`: `overlaps(...)`, `getEndTime()`, `assignTable(...)`, `cancel()`, `markSeated()`,
