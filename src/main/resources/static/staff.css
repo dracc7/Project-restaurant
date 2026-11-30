@@ -1,11 +1,11 @@
 :root {
     color-scheme: light;
     font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
-    color: #172e27;
-    background: #f5f6f1;
-    --line: #dce4dc;
-    --green: #1c5b48;
-    --muted: #52625a;
+    color: #141414;
+    background: #F5EFE3;
+    --line: #D8C8A3;
+    --green: #C9A227;
+    --muted: #625B50;
 }
 
 * { box-sizing: border-box; }
@@ -14,8 +14,11 @@
 body { margin: 0; }
 
 .topbar {
-    background: #193b31;
-    color: #fff;
+    background: #141414;
+    color: #C9A227;
+    border-bottom: 3px solid #C9A227;
+    font-family: Georgia, serif;
+    font-size:22px;
     font-weight: 650;
 }
 
@@ -30,7 +33,7 @@ body { margin: 0; }
     gap: 4px 16px;
 }
 
-.topbar span { color: #d5e7dc; font-size: .875rem; font-weight: 500; }
+.topbar span { color: #F5EFE3; font-size: .875rem; font-weight: 500; }
 
 main {
     max-width: 1240px;
@@ -38,7 +41,7 @@ main {
     padding: 32px clamp(16px, 4vw, 48px) 48px;
 }
 
-h1, h2, h3, p { margin: 0; }
+h1, h2, h3, p { color: #141414; font-family:Georgia, serif; margin: 0; }
 h1 { margin-bottom: 24px; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.04em; }
 h2 { font-size: 1.375rem; letter-spacing: -.025em; }
 h3 { font-size: 1.0625rem; }
@@ -61,7 +64,9 @@ h3 { font-size: 1.0625rem; }
 .panel {
     border: 1px solid var(--line);
     border-radius: 12px;
-    background: #fff;
+    background: #FFFCF5;
+    border-color: #C9A227;
+    box-shadow: 0 4px 12px rgba(0,0,0, 0.08);
     padding: 16px;
 }
 
@@ -87,8 +92,9 @@ h3 { font-size: 1.0625rem; }
 input, select, button {
     border-radius: 7px;
     border: 1px solid #b8c6bb;
-    background: #fff;
-    color: inherit;
+    background: #FFFCF5;
+    border-color: #D8C8A3;
+    color: #141414;
     font: inherit;
     font-size: .9rem;
     min-height: 40px;
@@ -96,19 +102,19 @@ input, select, button {
 }
 
 button {
-    border-color: var(--green);
-    background: var(--green);
-    color: #fff;
+    border-color: #A67C00;
+    background: #C9A227;
+    color: #141414;
     font-weight: 600;
     padding-inline: 12px;
     cursor: pointer;
 }
 
-button:hover:not(:disabled) { background: #164637; }
-button.secondary { border-color: #b8c6bb; background: #fff; color: #234e40; }
-button.secondary:hover:not(:disabled) { background: #eaf3ec; }
+button:hover:not(:disabled) { background: #A67C00;color:#FFFCF5; }
+button.secondary { border-color: #C9A227; background: #141414; color: #C9A227; }
+button.secondary:hover:not(:disabled) { background: #242424; }
 button:disabled, select:disabled { opacity: .65; cursor: default; }
-:focus-visible { outline: 2px solid #2d7a65; outline-offset: 2px; }
+:focus-visible { outline: 2px solid #A67C00; outline-offset: 2px; }
 
 form > label { display: block; margin-bottom: 5px; font-size: .875rem; font-weight: 600; }
 .control-row > :first-child { flex: 1; min-width: 0; }

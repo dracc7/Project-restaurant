@@ -1,0 +1,18 @@
+*{
+    box-sizing:border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #F5EFE3;
+    color: #141414;
+}
+
+a{
+    text-decoration: none;
+}
+
+button, input, select{
+    font:inherit;
+}
